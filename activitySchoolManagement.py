@@ -7,18 +7,37 @@ class Person:
         return self._age
 
 
-# Child class
+# Student child class
+class Student(Person):
+    def study(self):
+        print(self.name, "is studying")
+
+    def role(self):
+        print(self.name, "is a student")
+
+
+# Teacher child class
 class Teacher(Person):
     def teach(self):
         print(self.name, "is teaching")
 
+    def role(self):
+        print(self.name, "is a teacher")
 
-# Create an object
+
+# Create objects
+student1 = Student("Lina", 20)
 teacher1 = Teacher("Mona", 30)
 
-# Test inherited features
+
+# Student information
+print("Name:", student1.name)
+print("Age:", student1.get_age())
+student1.study()
+student1.role()
+
+# Teacher information
 print("Name:", teacher1.name)
 print("Age:", teacher1.get_age())
-
-# Call teach method
 teacher1.teach()
+teacher1.role()
