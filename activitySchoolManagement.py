@@ -8,17 +8,17 @@ class Person:
 
 
 # Child class
-class Student(Person):
-    def study(self):
-        print(self.name, "is studying")
+class Teacher(Person):
+    def teach(self):
+        print(self.name, "is teaching")
 
 
 # Create an object
-student1 = Student("Lina", 20)
+teacher1 = Teacher("Mona", 30)
 
 # Test inherited features
-print("Name:", student1.name)
-print("Age:", student1.get_age())
+print("Name:", teacher1.name)
+print("Age:", teacher1.get_age())
 
-# Call study method
-student1.study()
+# Call teach method
+teacher1.teach()
