@@ -42,26 +42,24 @@ class Principal(Person):
         print(self.name, "is managing the school")
 
 
+# Guidance Counselor Child Class
+class GuidanceCounselor(Person):
+    def role(self):
+        print(self.name, "is the guidance counselor")
+
+    def assist_students(self):
+        print(self.name, "is assisting students")
+
+
 # Create objects
 student1 = Student("Lina", 20)
 teacher1 = Teacher("Mona", 30)
 principal1 = Principal("Mr. X", 50)
+counselor1 = GuidanceCounselor("Ms. Ada", 35)
 
 
-# Student Information
-print("Name:", student1.name)
-print("Age:", student1.get_age())
-student1.study()
-student1.role()
-
-# Teacher Information
-print("Name:", teacher1.name)
-print("Age:", teacher1.get_age())
-teacher1.teach()
-teacher1.role()
-
-# Principal Information
-print("Name:", principal1.name)
-print("Age:", principal1.get_age())
-principal1.role()
-principal1.manage_school()
+# Test Guidance Counselor
+print("Name:", counselor1.name)
+print("Age:", counselor1.get_age())
+counselor1.role()
+counselor1.assist_students()
