@@ -1,60 +1,17 @@
-from abc import ABC, abstractmethod
+# Reflection Questions:
 
+# 1. Encapsulation protects information by keeping age in _age
+#    and allowing access through the get_age() method.
 
-# Abstract Parent Class
-class Person(ABC):
-    def __init__(self, name, age):
-        self.name = name
-        self._age = age
+# 2. Student inherits the name, _age, and get_age() method
+#    from the Person parent class.
 
-    def get_age(self):
-        return self._age
+# 3. role() produces different results because each class
+#    has its own implementation of the same method.
 
-    @abstractmethod
-    def role(self):
-        pass
+# 4. Person is an abstract class because it serves as a blueprint
+#    and requires child classes to implement the role() method.
 
-
-# Student Class
-class Student(Person):
-    def study(self):
-        print(self.name, "is studying")
-
-    def role(self):
-        print(self.name, "is a student")
-
-
-# Teacher Class
-class Teacher(Person):
-    def teach(self):
-        print(self.name, "is teaching")
-
-    def role(self):
-        print(self.name, "is a teacher")
-
-
-# Principal Class
-class Principal(Person):
-    def manage_school(self):
-        print(self.name, "is managing the school")
-
-    def role(self):
-        print(self.name, "is the principal")
-
-
-# Create Objects
-student1 = Student("Lina", 20)
-teacher1 = Teacher("Mona", 30)
-principal1 = Principal("Mr. X", 50)
-
-
-# Place objects in one list
-people = [student1, teacher1, principal1]
-
-
-# Demonstrate Polymorphism
-for person in people:
-    print("Name:", person.name)
-    print("Age:", person.get_age())
-    person.role()
-    print()nts()
+# 5. The four pillars work together by protecting data,
+#    reusing code, allowing different behaviors, and providing
+#    a common blueprint for all classes.
