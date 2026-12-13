@@ -15,7 +15,7 @@ class Person(ABC):
         pass
 
 
-# Student Child Class
+# Student Class
 class Student(Person):
     def study(self):
         print(self.name, "is studying")
@@ -24,7 +24,7 @@ class Student(Person):
         print(self.name, "is a student")
 
 
-# Teacher Child Class
+# Teacher Class
 class Teacher(Person):
     def teach(self):
         print(self.name, "is teaching")
@@ -33,33 +33,28 @@ class Teacher(Person):
         print(self.name, "is a teacher")
 
 
-# Principal Child Class
+# Principal Class
 class Principal(Person):
-    def role(self):
-        print(self.name, "is the principal")
-
     def manage_school(self):
         print(self.name, "is managing the school")
 
-
-# Guidance Counselor Child Class
-class GuidanceCounselor(Person):
     def role(self):
-        print(self.name, "is the guidance counselor")
-
-    def assist_students(self):
-        print(self.name, "is assisting students")
+        print(self.name, "is the principal")
 
 
-# Create objects
+# Create Objects
 student1 = Student("Lina", 20)
 teacher1 = Teacher("Mona", 30)
 principal1 = Principal("Mr. X", 50)
-counselor1 = GuidanceCounselor("Ms. Ada", 35)
 
 
-# Test Guidance Counselor
-print("Name:", counselor1.name)
-print("Age:", counselor1.get_age())
-counselor1.role()
-counselor1.assist_students()
+# Place objects in one list
+people = [student1, teacher1, principal1]
+
+
+# Demonstrate Polymorphism
+for person in people:
+    print("Name:", person.name)
+    print("Age:", person.get_age())
+    person.role()
+    print()nts()
